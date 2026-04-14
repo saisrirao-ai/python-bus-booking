@@ -1,4 +1,4 @@
-# 🚌 Bus Booking System (Python Tkinter)
+<img width="334" height="426" alt="python 2" src="https://github.com/user-attachments/assets/f1be21de-37d9-47d7-85bd-7d0554af94e9" /># 🚌 Bus Booking System (Python Tkinter)
 
 ## 📌 Project Overview
 
@@ -58,8 +58,9 @@ python Bus_Booking.py
 
 ## 📸 Screenshots
 
-![Main Screen](python1.png)
-![Booking Screen](python2.png)
+![Main Screen](images/main.png)
+
+![Booking Screen](images/booking.png)
 ---
 
 ## 📈 Future Enhancements
