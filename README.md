@@ -60,7 +60,6 @@ python Bus_Booking.py
 
 ![Main Screen](python1.png)
 ![Booking Screen](python2.png)
-
 ---
 
 ## 📈 Future Enhancements
